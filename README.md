@@ -41,12 +41,9 @@ I am a results-driven **Software Tester** specializing in building robust, scala
 ## 📊 GitHub Ecosystem Metrics
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.demolab.com/?user=SayanCispl&theme=tokyonight" alt="Sayan's GitHub Streak" width="48%" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=SayanCispl&theme=tokyonight" alt="Sayan's GitHub Streak" width="48%" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SayanCispl&layout=compact&theme=tokyonight" alt="Top Languages" width="60%" />
-</div>
 
 ---
 
